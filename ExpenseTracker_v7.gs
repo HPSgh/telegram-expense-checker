@@ -12,8 +12,8 @@
 // CONFIGURATION
 // ============================================================
 
-var TOKEN      = "8791179588:AAEXL_VQpBzhN0ffSUzgpzoQdzSiKYgdVi8";
-var SHEET_NAME = "Data Entry";
+var TOKEN      = "YOUR_TELEGRAM_TOKEN_HERE";
+var SHEET_NAME = "YOUR_GOOGLESHEET_FILE'S_SHEET_NAME";
 
 // Category lists — order determines button layout
 var CATEGORIES_OUT = [
